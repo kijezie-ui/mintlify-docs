@@ -1,4 +1,3 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
 > If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
 > - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
 > - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
@@ -18,20 +17,21 @@
 
 ## Terminology
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- Say "the school app" or "the app". The school is "Brightstar Academy", or "Brightstar" for short
+- Say "admin", "teacher", "pupil", and "parent or guardian"
+- Say "select", not "click" or "tap", because people use phones and computers
 
 ## Style preferences
-
-{/* Add any project-specific style rules below */}
 
 - Use active voice and second person ("you")
 - Keep sentences concise — one idea per sentence
 - Use sentence case for headings
-- Bold for UI elements: Click **Settings**
+- Bold for UI elements: Select **Settings**
+- Write for school staff and parents: short steps and plain words
 - Code formatting for file names, commands, paths, and code references
 
 ## Content boundaries
 
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+- Only document screens that are built. If part of a screen is empty for now, say so
+- Screenshots use sample data only (for example "Sample Person"), in light mode: phone 390 x 844 and computer 1280 x 800, saved at double size
+- Name images `screen-phone.png` and `screen-computer.png` in `images`

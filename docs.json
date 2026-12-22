@@ -2,72 +2,55 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Brightstar Academy Help",
+  "description": "Help for Brightstar Academy staff, parents, guardians and pupils using the school app.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0A6E79",
+    "light": "#74D8E0",
+    "dark": "#0A6E79"
+  },
+  "background": {
+    "color": {
+      "light": "#F4F3EF",
+      "dark": "#0B1517"
+    }
+  },
+  "fonts": {
+    "family": "Geologica"
   },
   "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/light.png",
+    "dark": "/logo/dark.png"
   },
-  "navbar": {
-    "links": [
+  "icons": {
+    "library": "lucide"
+  },
+  "navigation": {
+    "groups": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "group": "Start here",
+        "pages": ["index", "getting-around"]
+      },
+      {
+        "group": "Your account",
+        "pages": [
+          "account/sign-in",
+          "account/register",
+          "account/reset-password"
+        ]
+      },
+      {
+        "group": "Your home page",
+        "pages": ["home/admin", "home/teacher", "home/guardian", "home/pupil"]
       }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Open the app",
+      "href": "https://bsa.rotapad.com"
     }
   }
 }
