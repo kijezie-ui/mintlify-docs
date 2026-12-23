@@ -5,3 +5,7 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# Notes for Claude, not guide pages
+CLAUDE.md
+skills.md

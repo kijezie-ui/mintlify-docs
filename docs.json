@@ -43,6 +43,29 @@
       {
         "group": "Your home page",
         "pages": ["home/admin", "home/teacher", "home/guardian", "home/pupil"]
+      },
+      {
+        "group": "Every day",
+        "pages": [
+          "everyday/register",
+          "everyday/timetable",
+          "everyday/download"
+        ]
+      },
+      {
+        "group": "Manage the school",
+        "pages": [
+          "manage/school-year",
+          "manage/classes",
+          "manage/subjects",
+          "manage/pupils",
+          "manage/staff",
+          "manage/activity"
+        ]
+      },
+      {
+        "group": "Finance",
+        "pages": ["finance/fees"]
       }
     ]
   },
